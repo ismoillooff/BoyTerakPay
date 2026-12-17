@@ -1,0 +1,29 @@
+[Unit]
+Description=BoyTerakPay — to'lovlarni provayder yozuvlari bilan solishtirish
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=root
+WorkingDirectory=/root/MiniAppTelegram/BoyTerakProect/BoyTerakPay/BackendBoyTerakPay
+Environment=DJANGO_SETTINGS_MODULE=config.settings.prod
+# Scheduled buyruq --no-audit bilan DBga umuman yozmaydi; topilmalar
+# journald'da qoladi. Hech qanday moliyaviy yozuvni o'zgartirmaydi.
+# Jiddiy nomuvofiqlik topilsa chiqish kodi 1 bo'ladi va xizmat FAILED
+# holatiga o'tadi — monitoring aynan shuni kuzatadi.
+# Tuzatish alohida amal: manage.py apply_payment_correction
+ExecStart=/usr/bin/flock --nonblock /run/lock/boyterakpay-payments-reconcile.lock \
+    /root/MiniAppTelegram/BoyTerakProect/BoyTerakPay/BackendBoyTerakPay/venv/bin/python \
+    manage.py reconcile_payments --no-audit
+TimeoutStartSec=600
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=boyterakpay-payments-reconcile
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectKernelTunables=true
+ProtectControlGroups=true
+
+[Install]
+WantedBy=multi-user.target

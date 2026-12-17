@@ -1,0 +1,11 @@
+[Unit]
+Description=BoyTerakPay — kundalik nazorat tekshiruvi
+Requires=boyterakpay-reconcile.service
+
+[Timer]
+# Hisoblashdan 45 daqiqa keyin — yaratish tugaganiga ishonch hosil qilib.
+OnCalendar=*-*-* 01:00:00 Asia/Tashkent
+Persistent=true
+
+[Install]
+WantedBy=timers.target

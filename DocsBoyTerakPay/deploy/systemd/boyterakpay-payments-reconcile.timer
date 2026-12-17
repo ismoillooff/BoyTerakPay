@@ -1,0 +1,12 @@
+[Unit]
+Description=BoyTerakPay — to'lovlarni kunlik solishtirish
+
+[Timer]
+# Hisoblanmalarni solishtirishdan keyin — kechikkan provayder
+# callback'lari ham shu vaqtga qadar yetib ulguradi.
+OnCalendar=*-*-* 01:30:00 Asia/Tashkent
+Persistent=true
+RandomizedDelaySec=120
+
+[Install]
+WantedBy=timers.target

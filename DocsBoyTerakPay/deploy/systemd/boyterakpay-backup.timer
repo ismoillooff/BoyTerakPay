@@ -1,0 +1,12 @@
+[Unit]
+Description=BoyTerakPay — kunlik SQLite backup
+
+[Timer]
+# Billing (00:15), billing reconcile (01:00) va payment reconcile (01:30)
+# bilan to'qnashmasligi uchun alohida oynada.
+OnCalendar=*-*-* 02:10:00 Asia/Tashkent
+Persistent=true
+RandomizedDelaySec=300
+
+[Install]
+WantedBy=timers.target

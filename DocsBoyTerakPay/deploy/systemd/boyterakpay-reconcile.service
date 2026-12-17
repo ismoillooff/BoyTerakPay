@@ -1,0 +1,22 @@
+[Unit]
+Description=BoyTerakPay — hisoblanmalarni solishtirish (nazorat)
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=root
+WorkingDirectory=/root/MiniAppTelegram/BoyTerakProect/BoyTerakPay/BackendBoyTerakPay
+Environment=DJANGO_SETTINGS_MODULE=config.settings.prod
+# --fail-on-anomaly: anomaliya topilsa xizmat FAILED bo'ladi va monitoring
+# buni ko'radi. Bu buyruq hech narsani tuzatmaydi.
+ExecStart=/root/MiniAppTelegram/BoyTerakProect/BoyTerakPay/BackendBoyTerakPay/venv/bin/python \
+    manage.py reconcile_daily_charges --fail-on-anomaly
+TimeoutStartSec=600
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=boyterakpay-reconcile
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

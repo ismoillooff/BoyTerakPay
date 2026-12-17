@@ -1,0 +1,12 @@
+# Bot testlari uchun QO'SHIMCHA paketlar.
+#
+# Nima uchun alohida fayl: `requirements.txt` productionda o'rnatiladi va
+# unga test paketlarini qo'shish ishlayotgan servisga keraksiz bog'liqlik
+# olib keladi. Lekin test paketlari HECH QAYERDA yozilmagan bo'lsa,
+# `pytest` toza muhitda umuman ishga tushmaydi (aynan shu holat topilgan).
+#
+#   ./venv/bin/pip install -r requirements-dev.txt
+#   ./venv/bin/python -m pytest
+-r requirements.txt
+pytest==9.1.1
+pytest-asyncio==1.4.0

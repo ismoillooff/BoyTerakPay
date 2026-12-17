@@ -1,0 +1,25 @@
+[Unit]
+Description=BoyTerakPay — Telegram bot (aiogram polling)
+After=network-online.target boyterakpay-api.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=root
+WorkingDirectory=/root/MiniAppTelegram/BoyTerakProect/BoyTerakPay/BotBoyTerakPay
+ExecStart=/root/MiniAppTelegram/BoyTerakProect/BoyTerakPay/BotBoyTerakPay/venv/bin/python -m bot.main
+
+# Bot backendga bog'liq, lekin backend vaqtincha yiqilsa bot O'LMASLIGI kerak —
+# u foydalanuvchiga «server bilan aloqa yo'q» deb javob beradi va ishlashda
+# davom etadi (api.py dagi BackendError). Restart faqat jarayon o'lganda.
+Restart=always
+RestartSec=10
+
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=boyterakpay-bot
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

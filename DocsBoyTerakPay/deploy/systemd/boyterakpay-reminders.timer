@@ -1,0 +1,11 @@
+[Unit]
+Description=BoyTerakPay — kunlik eslatmalar jadvali
+
+[Timer]
+# Barcha biznes sana hisoblari Django TIME_ZONE=Asia/Tashkent bilan ishlaydi.
+OnCalendar=*-*-* 09:00:00 Asia/Tashkent
+Persistent=true
+RandomizedDelaySec=120
+
+[Install]
+WantedBy=timers.target

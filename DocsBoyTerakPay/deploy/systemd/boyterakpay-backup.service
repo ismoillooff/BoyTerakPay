@@ -1,0 +1,24 @@
+[Unit]
+Description=BoyTerakPay — WAL-safe SQLite backup
+After=local-fs.target
+
+[Service]
+Type=oneshot
+User=root
+UMask=0077
+WorkingDirectory=/root/MiniAppTelegram/BoyTerakProect/BoyTerakPay/BackendBoyTerakPay
+Environment=DJANGO_SETTINGS_MODULE=config.settings.prod
+ExecStart=/root/MiniAppTelegram/BoyTerakProect/BoyTerakPay/BackendBoyTerakPay/venv/bin/python \
+    manage.py backup_database
+TimeoutStartSec=1800
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=boyterakpay-backup
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectKernelTunables=true
+ProtectControlGroups=true
+
+[Install]
+WantedBy=multi-user.target

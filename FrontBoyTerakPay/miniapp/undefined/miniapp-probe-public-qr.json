@@ -1,0 +1,4055 @@
+[
+ {
+  "role": "seller",
+  "name": "/seller",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "viewport": {
+   "width": 320,
+   "height": 568
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "viewport": {
+   "width": 320,
+   "height": 568
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/debt",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "viewport": {
+   "width": 320,
+   "height": 568
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/calendar",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "viewport": {
+   "width": 320,
+   "height": 568
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/history",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "viewport": {
+   "width": 320,
+   "height": 568
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/history/11111111-1111-4111-8111-111111111111",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "viewport": {
+   "width": 320,
+   "height": 568
+  },
+  "docOverflowPx": 1,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/cash-declarations",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "viewport": {
+   "width": 320,
+   "height": 568
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/shop",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "viewport": {
+   "width": 320,
+   "height": 568
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a.joyim-collector-phone «+998907654321» (162×16)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/support",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "viewport": {
+   "width": 320,
+   "height": 568
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/notifications",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "viewport": {
+   "width": 320,
+   "height": 568
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/profile",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "viewport": {
+   "width": 320,
+   "height": 568
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "naqd-sheet",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "viewport": {
+   "width": 320,
+   "height": 568
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "viewport": {
+   "width": 360,
+   "height": 640
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "viewport": {
+   "width": 360,
+   "height": 640
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/debt",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "viewport": {
+   "width": 360,
+   "height": 640
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/calendar",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "viewport": {
+   "width": 360,
+   "height": 640
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/history",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "viewport": {
+   "width": 360,
+   "height": 640
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/history/11111111-1111-4111-8111-111111111111",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "viewport": {
+   "width": 360,
+   "height": 640
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/cash-declarations",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "viewport": {
+   "width": 360,
+   "height": 640
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/shop",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "viewport": {
+   "width": 360,
+   "height": 640
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a.joyim-collector-phone «+998907654321» (186×16)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/support",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "viewport": {
+   "width": 360,
+   "height": 640
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/notifications",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "viewport": {
+   "width": 360,
+   "height": 640
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/profile",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "viewport": {
+   "width": 360,
+   "height": 640
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "naqd-sheet",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "viewport": {
+   "width": 360,
+   "height": 640
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "viewport": {
+   "width": 390,
+   "height": 844
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "viewport": {
+   "width": 390,
+   "height": 844
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/debt",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "viewport": {
+   "width": 390,
+   "height": 844
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/calendar",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "viewport": {
+   "width": 390,
+   "height": 844
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/history",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "viewport": {
+   "width": 390,
+   "height": 844
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/history/11111111-1111-4111-8111-111111111111",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "viewport": {
+   "width": 390,
+   "height": 844
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/cash-declarations",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "viewport": {
+   "width": 390,
+   "height": 844
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/shop",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "viewport": {
+   "width": 390,
+   "height": 844
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a.joyim-collector-phone «+998907654321» (216×16)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/support",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "viewport": {
+   "width": 390,
+   "height": 844
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/notifications",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "viewport": {
+   "width": 390,
+   "height": 844
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/profile",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "viewport": {
+   "width": 390,
+   "height": 844
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "naqd-sheet",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "viewport": {
+   "width": 390,
+   "height": 844
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "viewport": {
+   "width": 414,
+   "height": 896
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "viewport": {
+   "width": 414,
+   "height": 896
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/debt",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "viewport": {
+   "width": 414,
+   "height": 896
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/calendar",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "viewport": {
+   "width": 414,
+   "height": 896
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/history",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "viewport": {
+   "width": 414,
+   "height": 896
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/history/11111111-1111-4111-8111-111111111111",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "viewport": {
+   "width": 414,
+   "height": 896
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/cash-declarations",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "viewport": {
+   "width": 414,
+   "height": 896
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/shop",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "viewport": {
+   "width": 414,
+   "height": 896
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a.joyim-collector-phone «+998907654321» (240×16)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/support",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "viewport": {
+   "width": 414,
+   "height": 896
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/notifications",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "viewport": {
+   "width": 414,
+   "height": 896
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/profile",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "viewport": {
+   "width": 414,
+   "height": 896
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "naqd-sheet",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "viewport": {
+   "width": 414,
+   "height": 896
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "viewport": {
+   "width": 768,
+   "height": 1024
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "viewport": {
+   "width": 768,
+   "height": 1024
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/debt",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "viewport": {
+   "width": 768,
+   "height": 1024
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/calendar",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "viewport": {
+   "width": 768,
+   "height": 1024
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/history",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "viewport": {
+   "width": 768,
+   "height": 1024
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/history/11111111-1111-4111-8111-111111111111",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "viewport": {
+   "width": 768,
+   "height": 1024
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/cash-declarations",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "viewport": {
+   "width": 768,
+   "height": 1024
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/shop",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "viewport": {
+   "width": 768,
+   "height": 1024
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a.joyim-collector-phone «+998907654321» (346×16)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/support",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "viewport": {
+   "width": 768,
+   "height": 1024
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/notifications",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "viewport": {
+   "width": 768,
+   "height": 1024
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/profile",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "viewport": {
+   "width": 768,
+   "height": 1024
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "naqd-sheet",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "viewport": {
+   "width": 768,
+   "height": 1024
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "viewport": {
+   "width": 1024,
+   "height": 768
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "viewport": {
+   "width": 1024,
+   "height": 768
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/debt",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "viewport": {
+   "width": 1024,
+   "height": 768
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/calendar",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "viewport": {
+   "width": 1024,
+   "height": 768
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/history",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "viewport": {
+   "width": 1024,
+   "height": 768
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/history/11111111-1111-4111-8111-111111111111",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "viewport": {
+   "width": 1024,
+   "height": 768
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/cash-declarations",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "viewport": {
+   "width": 1024,
+   "height": 768
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/shop",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "viewport": {
+   "width": 1024,
+   "height": 768
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a.joyim-collector-phone «+998907654321» (346×16)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/support",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "viewport": {
+   "width": 1024,
+   "height": 768
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/notifications",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "viewport": {
+   "width": 1024,
+   "height": 768
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/profile",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "viewport": {
+   "width": 1024,
+   "height": 768
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "naqd-sheet",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "viewport": {
+   "width": 1024,
+   "height": 768
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "viewport": {
+   "width": 1366,
+   "height": 768
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "viewport": {
+   "width": 1366,
+   "height": 768
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/debt",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "viewport": {
+   "width": 1366,
+   "height": 768
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/calendar",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "viewport": {
+   "width": 1366,
+   "height": 768
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/history",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "viewport": {
+   "width": 1366,
+   "height": 768
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/history/11111111-1111-4111-8111-111111111111",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "viewport": {
+   "width": 1366,
+   "height": 768
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/cash-declarations",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "viewport": {
+   "width": 1366,
+   "height": 768
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/shop",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "viewport": {
+   "width": 1366,
+   "height": 768
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a.joyim-collector-phone «+998907654321» (346×16)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/support",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "viewport": {
+   "width": 1366,
+   "height": 768
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/notifications",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "viewport": {
+   "width": 1366,
+   "height": 768
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/profile",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "viewport": {
+   "width": 1366,
+   "height": 768
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "naqd-sheet",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "viewport": {
+   "width": 1366,
+   "height": 768
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/debt",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/calendar",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/history",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/history/11111111-1111-4111-8111-111111111111",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/payments/cash-declarations",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/shop",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a.joyim-collector-phone «+998907654321» (346×16)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/support",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/notifications",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "/seller/profile",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller",
+  "name": "naqd-sheet",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller-pending",
+  "name": "/seller",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "viewport": {
+   "width": 320,
+   "height": 568
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller-pending",
+  "name": "/seller/payments/cash-declarations",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "viewport": {
+   "width": 320,
+   "height": 568
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller-pending",
+  "name": "pending-sheet",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "viewport": {
+   "width": 320,
+   "height": 568
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller-pending",
+  "name": "/seller",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "viewport": {
+   "width": 360,
+   "height": 640
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller-pending",
+  "name": "/seller/payments/cash-declarations",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "viewport": {
+   "width": 360,
+   "height": 640
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller-pending",
+  "name": "pending-sheet",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "viewport": {
+   "width": 360,
+   "height": 640
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller-pending",
+  "name": "/seller",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "viewport": {
+   "width": 390,
+   "height": 844
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller-pending",
+  "name": "/seller/payments/cash-declarations",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "viewport": {
+   "width": 390,
+   "height": 844
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller-pending",
+  "name": "pending-sheet",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "viewport": {
+   "width": 390,
+   "height": 844
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller-pending",
+  "name": "/seller",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "viewport": {
+   "width": 414,
+   "height": 896
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller-pending",
+  "name": "/seller/payments/cash-declarations",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "viewport": {
+   "width": 414,
+   "height": 896
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller-pending",
+  "name": "pending-sheet",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "viewport": {
+   "width": 414,
+   "height": 896
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller-pending",
+  "name": "/seller",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "viewport": {
+   "width": 768,
+   "height": 1024
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller-pending",
+  "name": "/seller/payments/cash-declarations",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "viewport": {
+   "width": 768,
+   "height": 1024
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller-pending",
+  "name": "pending-sheet",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "viewport": {
+   "width": 768,
+   "height": 1024
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller-pending",
+  "name": "/seller",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "viewport": {
+   "width": 1024,
+   "height": 768
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [
+   "a «Barchasini ko'rish» (136×20)",
+   "a «Barchasi» (74×20)"
+  ],
+  "dialogs": []
+ },
+ {
+  "role": "seller-pending",
+  "name": "/seller/payments/cash-declarations",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "viewport": {
+   "width": 1024,
+   "height": 768
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "seller-pending",
+  "name": "pending-sheet",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/seller?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/seller?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "seller-pending",
+  "name": "/seller",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/seller?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/seller?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "seller-pending",
+  "name": "/seller/payments/cash-declarations",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/seller/payments/cash-declarations?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/seller/payments/cash-declarations?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "seller-pending",
+  "name": "pending-sheet",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/seller?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/seller?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "seller-pending",
+  "name": "/seller",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/seller?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/seller?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "seller-pending",
+  "name": "/seller/payments/cash-declarations",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/seller/payments/cash-declarations?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/seller/payments/cash-declarations?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "seller-pending",
+  "name": "pending-sheet",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/seller?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/seller?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/shops",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/shops/55555555-5555-4555-8555-555555555555",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops/55555555-5555-4555-8555-555555555555?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops/55555555-5555-4555-8555-555555555555?qa_init_data=eA%3D%3D\", waiting until "
+ },
+ {
+  "role": "collector",
+  "name": "/collector/debtors",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/debtors?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/debtors?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/route",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/route?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/route?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/collection",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/collection?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/collection?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/collection/history",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/collection/history?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/collection/history?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/cash-confirmations",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/cashbox",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cashbox?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cashbox?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/issues",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/issues?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/issues?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/notifications",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/notifications?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/notifications?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/day-close",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/day-close?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/day-close?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/profile",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/profile?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/profile?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/profile/performance",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/profile/performance?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/profile/performance?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "pay-sheet",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "qr-sheet",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops?intent=qr&qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops?intent=qr&qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "reject-sheet",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "confirm-sheet",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/shops",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/shops/55555555-5555-4555-8555-555555555555",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops/55555555-5555-4555-8555-555555555555?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops/55555555-5555-4555-8555-555555555555?qa_init_data=eA%3D%3D\", waiting until "
+ },
+ {
+  "role": "collector",
+  "name": "/collector/debtors",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/debtors?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/debtors?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/route",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/route?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/route?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/collection",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/collection?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/collection?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/collection/history",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/collection/history?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/collection/history?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/cash-confirmations",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/cashbox",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cashbox?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cashbox?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/issues",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/issues?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/issues?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/notifications",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/notifications?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/notifications?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/day-close",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/day-close?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/day-close?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/profile",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/profile?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/profile?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/profile/performance",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/profile/performance?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/profile/performance?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "pay-sheet",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "qr-sheet",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops?intent=qr&qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops?intent=qr&qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "reject-sheet",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "confirm-sheet",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/shops",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/shops/55555555-5555-4555-8555-555555555555",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops/55555555-5555-4555-8555-555555555555?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops/55555555-5555-4555-8555-555555555555?qa_init_data=eA%3D%3D\", waiting until "
+ },
+ {
+  "role": "collector",
+  "name": "/collector/debtors",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/debtors?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/debtors?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/route",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/route?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/route?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/collection",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/collection?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/collection?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/collection/history",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/collection/history?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/collection/history?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/cash-confirmations",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/cashbox",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cashbox?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cashbox?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/issues",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/issues?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/issues?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/notifications",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/notifications?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/notifications?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/day-close",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/day-close?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/day-close?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/profile",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/profile?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/profile?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/profile/performance",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/profile/performance?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/profile/performance?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "pay-sheet",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "qr-sheet",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops?intent=qr&qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops?intent=qr&qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "reject-sheet",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "confirm-sheet",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/shops",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/shops/55555555-5555-4555-8555-555555555555",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops/55555555-5555-4555-8555-555555555555?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops/55555555-5555-4555-8555-555555555555?qa_init_data=eA%3D%3D\", waiting until "
+ },
+ {
+  "role": "collector",
+  "name": "/collector/debtors",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/debtors?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/debtors?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/route",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/route?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/route?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/collection",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/collection?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/collection?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/collection/history",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/collection/history?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/collection/history?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/cash-confirmations",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/cashbox",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cashbox?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cashbox?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/issues",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/issues?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/issues?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/notifications",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/notifications?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/notifications?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/day-close",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/day-close?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/day-close?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/profile",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/profile?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/profile?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/profile/performance",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/profile/performance?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/profile/performance?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "pay-sheet",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "qr-sheet",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops?intent=qr&qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops?intent=qr&qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "reject-sheet",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "confirm-sheet",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/shops",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/shops/55555555-5555-4555-8555-555555555555",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops/55555555-5555-4555-8555-555555555555?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops/55555555-5555-4555-8555-555555555555?qa_init_data=eA%3D%3D\", waiting until "
+ },
+ {
+  "role": "collector",
+  "name": "/collector/debtors",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/debtors?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/debtors?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/route",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/route?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/route?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/collection",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/collection?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/collection?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/collection/history",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/collection/history?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/collection/history?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/cash-confirmations",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/cashbox",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cashbox?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cashbox?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/issues",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/issues?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/issues?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/notifications",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/notifications?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/notifications?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/day-close",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/day-close?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/day-close?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/profile",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/profile?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/profile?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/profile/performance",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/profile/performance?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/profile/performance?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "pay-sheet",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "qr-sheet",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops?intent=qr&qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops?intent=qr&qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "reject-sheet",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "confirm-sheet",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/shops",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/shops/55555555-5555-4555-8555-555555555555",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops/55555555-5555-4555-8555-555555555555?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops/55555555-5555-4555-8555-555555555555?qa_init_data=eA%3D%3D\", waiting until "
+ },
+ {
+  "role": "collector",
+  "name": "/collector/debtors",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/debtors?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/debtors?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/route",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/route?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/route?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/collection",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/collection?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/collection?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/collection/history",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/collection/history?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/collection/history?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/cash-confirmations",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/cashbox",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cashbox?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cashbox?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/issues",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/issues?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/issues?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/notifications",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/notifications?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/notifications?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/day-close",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/day-close?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/day-close?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/profile",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/profile?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/profile?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/profile/performance",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/profile/performance?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/profile/performance?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "pay-sheet",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "qr-sheet",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops?intent=qr&qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops?intent=qr&qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "reject-sheet",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "confirm-sheet",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/shops",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/shops/55555555-5555-4555-8555-555555555555",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops/55555555-5555-4555-8555-555555555555?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops/55555555-5555-4555-8555-555555555555?qa_init_data=eA%3D%3D\", waiting until "
+ },
+ {
+  "role": "collector",
+  "name": "/collector/debtors",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/debtors?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/debtors?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/route",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/route?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/route?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/collection",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/collection?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/collection?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/collection/history",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/collection/history?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/collection/history?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/cash-confirmations",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/cashbox",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cashbox?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cashbox?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/issues",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/issues?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/issues?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/notifications",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/notifications?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/notifications?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/day-close",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/day-close?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/day-close?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/profile",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/profile?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/profile?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/profile/performance",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/profile/performance?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/profile/performance?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "pay-sheet",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "qr-sheet",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops?intent=qr&qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops?intent=qr&qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "reject-sheet",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "confirm-sheet",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/shops",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/shops/55555555-5555-4555-8555-555555555555",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops/55555555-5555-4555-8555-555555555555?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops/55555555-5555-4555-8555-555555555555?qa_init_data=eA%3D%3D\", waiting until "
+ },
+ {
+  "role": "collector",
+  "name": "/collector/debtors",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/debtors?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/debtors?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/route",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/route?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/route?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/collection",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/collection?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/collection?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/collection/history",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/collection/history?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/collection/history?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/cash-confirmations",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/cashbox",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cashbox?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cashbox?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/issues",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/issues?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/issues?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/notifications",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/notifications?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/notifications?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/day-close",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/day-close?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/day-close?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/profile",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/profile?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/profile?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "/collector/profile/performance",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/profile/performance?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/profile/performance?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "pay-sheet",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "qr-sheet",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/shops?intent=qr&qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/shops?intent=qr&qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "reject-sheet",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "collector",
+  "name": "confirm-sheet",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/collector/cash-confirmations?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "viewport": {
+   "width": 320,
+   "height": 568
+  },
+  "docOverflowPx": 0,
+  "offscreen": [],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/handovers",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "viewport": {
+   "width": 320,
+   "height": 568
+  },
+  "docOverflowPx": 10,
+  "offscreen": [
+   "span.shrink-0.text-[12px].font-semibold «HO-10001» (left=263, right=330, vw=320)",
+   "span.shrink-0.text-[12px].font-semibold «HO-10002» (left=263, right=330, vw=320)"
+  ],
+  "covered": [],
+  "tinyTargets": [],
+  "dialogs": []
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/handovers/11111111-1111-4111-8111-111111111111",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\", waiting un"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/cashbox",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/cashbox?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/cashbox?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/cashbox/22222222-2222-4222-8222-222222222222",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/cashbox/22222222-2222-4222-8222-222222222222?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/cashbox/22222222-2222-4222-8222-222222222222?qa_init_data=eA%3D%3D\", waiting until "
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/history",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/history?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/history?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/notifications",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/notifications?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/notifications?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/profile",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/profile?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/profile?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "confirm-sheet",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\", waiting un"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/handovers",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/handovers?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/handovers?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/handovers/11111111-1111-4111-8111-111111111111",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\", waiting un"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/cashbox",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/cashbox?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/cashbox?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/cashbox/22222222-2222-4222-8222-222222222222",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/cashbox/22222222-2222-4222-8222-222222222222?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/cashbox/22222222-2222-4222-8222-222222222222?qa_init_data=eA%3D%3D\", waiting until "
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/history",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/history?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/history?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/notifications",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/notifications?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/notifications?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/profile",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/profile?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/profile?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "confirm-sheet",
+  "vp": {
+   "width": 360,
+   "height": 640
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\", waiting un"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/handovers",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/handovers?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/handovers?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/handovers/11111111-1111-4111-8111-111111111111",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\", waiting un"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/cashbox",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/cashbox?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/cashbox?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/cashbox/22222222-2222-4222-8222-222222222222",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/cashbox/22222222-2222-4222-8222-222222222222?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/cashbox/22222222-2222-4222-8222-222222222222?qa_init_data=eA%3D%3D\", waiting until "
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/history",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/history?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/history?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/notifications",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/notifications?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/notifications?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/profile",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/profile?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/profile?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "confirm-sheet",
+  "vp": {
+   "width": 390,
+   "height": 844
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\", waiting un"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/handovers",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/handovers?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/handovers?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/handovers/11111111-1111-4111-8111-111111111111",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\", waiting un"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/cashbox",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/cashbox?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/cashbox?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/cashbox/22222222-2222-4222-8222-222222222222",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/cashbox/22222222-2222-4222-8222-222222222222?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/cashbox/22222222-2222-4222-8222-222222222222?qa_init_data=eA%3D%3D\", waiting until "
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/history",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/history?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/history?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/notifications",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/notifications?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/notifications?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/profile",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/profile?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/profile?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "confirm-sheet",
+  "vp": {
+   "width": 414,
+   "height": 896
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\", waiting un"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/handovers",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/handovers?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/handovers?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/handovers/11111111-1111-4111-8111-111111111111",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\", waiting un"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/cashbox",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/cashbox?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/cashbox?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/cashbox/22222222-2222-4222-8222-222222222222",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/cashbox/22222222-2222-4222-8222-222222222222?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/cashbox/22222222-2222-4222-8222-222222222222?qa_init_data=eA%3D%3D\", waiting until "
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/history",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/history?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/history?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/notifications",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/notifications?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/notifications?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/profile",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/profile?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/profile?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "confirm-sheet",
+  "vp": {
+   "width": 768,
+   "height": 1024
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\", waiting un"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/handovers",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/handovers?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/handovers?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/handovers/11111111-1111-4111-8111-111111111111",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\", waiting un"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/cashbox",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/cashbox?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/cashbox?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/cashbox/22222222-2222-4222-8222-222222222222",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/cashbox/22222222-2222-4222-8222-222222222222?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/cashbox/22222222-2222-4222-8222-222222222222?qa_init_data=eA%3D%3D\", waiting until "
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/history",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/history?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/history?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/notifications",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/notifications?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/notifications?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/profile",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/profile?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/profile?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "confirm-sheet",
+  "vp": {
+   "width": 1024,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\", waiting un"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/handovers",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/handovers?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/handovers?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/handovers/11111111-1111-4111-8111-111111111111",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\", waiting un"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/cashbox",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/cashbox?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/cashbox?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/cashbox/22222222-2222-4222-8222-222222222222",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/cashbox/22222222-2222-4222-8222-222222222222?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/cashbox/22222222-2222-4222-8222-222222222222?qa_init_data=eA%3D%3D\", waiting until "
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/history",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/history?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/history?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/notifications",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/notifications?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/notifications?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/profile",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/profile?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/profile?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "confirm-sheet",
+  "vp": {
+   "width": 1366,
+   "height": 768
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\", waiting un"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/handovers",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/handovers?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/handovers?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/handovers/11111111-1111-4111-8111-111111111111",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\", waiting un"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/cashbox",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/cashbox?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/cashbox?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/cashbox/22222222-2222-4222-8222-222222222222",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/cashbox/22222222-2222-4222-8222-222222222222?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/cashbox/22222222-2222-4222-8222-222222222222?qa_init_data=eA%3D%3D\", waiting until "
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/history",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/history?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/history?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/notifications",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/notifications?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/notifications?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "/cashier/profile",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/profile?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/profile?qa_init_data=eA%3D%3D\", waiting until \"load\"\u001b[22m\n"
+ },
+ {
+  "role": "cashier",
+  "name": "confirm-sheet",
+  "vp": {
+   "width": 1440,
+   "height": 900
+  },
+  "error": "Error: page.goto: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/app/cashier/handovers/11111111-1111-4111-8111-111111111111?qa_init_data=eA%3D%3D\", waiting un"
+ },
+ {
+  "role": "public",
+  "name": "/pay/tok",
+  "vp": {
+   "width": 320,
+   "height": 568
+  },
+  "error": "Error: page.goto: net::ERR_ABORTED; maybe frame was detached?\nCall log:\n\u001b[2m  - navigating to \"http://127.0.0.1:3120/pay/tok\", waiting until \"load\"\u001b[22m\n"
+ }
+]

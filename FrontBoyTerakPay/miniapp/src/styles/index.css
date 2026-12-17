@@ -1,0 +1,314 @@
+@import "tailwindcss";
+
+/*
+  BoyTerakPay — mobil dizayn tizimi.
+  To'liq spetsifikatsiya: DocsBoyTerakPay/mobile-design-system.md
+
+  QAROR: aksent va moliyaviy holat ranglari Telegram mavzusidan
+  OLINMAYDI. Sabab ikkita:
+    1. Ilova har qurilmada boshqacha ko'rinsa, u brend emas — u vidjet.
+       BoyTerak aksenti admin paneldagi `--color-brand: #2450e6` bilan
+       BIR XIL, ya'ni ikkala mahsulot bitta identifikatorga ega.
+    2. «To'langan» yashilligi foydalanuvchi mavzusiga bog'liq bo'lsa,
+       moliyaviy holat o'qilmay qoladi.
+
+  Telegram mavzusidan faqat sahifa foni moslashadi (ixtiyoriy).
+*/
+@theme {
+  /* ---------------------------------------------------------- neytral */
+  --color-bg: #f5f6f8;
+  --color-card: #ffffff;
+  --color-surface: #f5f6f8;
+  --color-surface-2: #eef0f4;
+  --color-text: #0d1220;
+  --color-text-2: #5b6472;
+  --color-muted: #5b6472;
+  --color-text-3: #8b94a3;
+  --color-border: #e3e6ec;
+  --color-line-soft: #eef0f4;
+  --color-subtle: #f0f2f6;
+
+  /* ---------------------------------------------------------- brend */
+  --color-accent: #2450e6;
+  --color-accent-press: #1c40c4;
+  --color-accent-soft: #e8edfd;
+  --color-accent-text: #ffffff;
+  --color-link: #2450e6;
+
+  /* ------------------------------------------- moliyaviy holat ranglari
+     Ma'nosi HECH QACHON o'zgarmaydi. Har biri yumshoq juftga ega —
+     fon sifatida faqat yumshoq variant ishlatiladi. */
+  --color-paid: #0d9488;
+  --color-paid-soft: #e0f2f0;
+  --color-partial: #d97706;
+  --color-partial-soft: #fdf0dd;
+  --color-unpaid: #dc2626;
+  --color-unpaid-soft: #fce9e9;
+  --color-pending: #4f46e5;
+  --color-pending-soft: #eceafc;
+  --color-alert: #b45309;
+  --color-neutral-soft: #eef0f4;
+
+  /* ---------------------------------------------------------- geometriya */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-card: 16px;
+  --radius-xl: 20px;
+
+  /*
+    Pastki navigatsiya — YAGONA manba. Menyu balandligi safe-area'SIZ;
+    iOS Telegram WebView'dagi uy indikatori bo'shlig'i `--safe-bottom`
+    orqali alohida qo'shiladi (menyu ichiga siqilmaydi).
+  */
+  --bottom-nav-height: 60px;
+  /* iOS uy indikatori (env) va Telegram'ning o'z paneli (telegram-web-app.js
+     API 8.0+ `--tg-safe-area-inset-bottom` ni o'zi o'rnatadi) — kattasi. */
+  --safe-bottom: max(env(safe-area-inset-bottom, 0px), var(--tg-safe-area-inset-bottom, 0px));
+  /* Eski nom — mavjud hisob-kitoblar uchun. */
+  --nav-height: var(--bottom-nav-height);
+
+  /*
+    Qatlamlar tartibi (pastdan yuqoriga): yopishqoq amal < pastki menyu <
+    bottom sheet/modal < toast. Sheet menyudan YUQORIDA — aks holda uning
+    pastidagi asosiy tugma (QR yaratish, tasdiqlash) menyu ostida qoladi.
+  */
+  --z-sticky: 30;
+  --z-nav: 40;
+  --z-sheet: 60;
+  --z-toast: 70;
+  /* Sarlavha balandligi — yopishqoq offsetlar shundan hisoblanadi */
+  --header-height: 52px;
+
+  /* Soya FAQAT suzuvchi qatlamlarda: pastki panel va bottom sheet.
+     Kartalar chegara bilan ajratiladi — bu ekranni tinch qiladi. */
+  /* Mavjud ekranlar `shadow-[var(--shadow-card)]` ishlatadi. Uni SOYA
+     emas, 1px chegaraga aylantiramiz — shunda eski chaqiruvlar
+     o'zgartirilmasdan yangi tilga o'tadi (ekran tinchroq bo'ladi). */
+  --shadow-card: 0 0 0 1px var(--color-border);
+  --shadow-nav: 0 -1px 0 rgb(13 18 32 / 0.06);
+  --shadow-sheet: 0 -8px 40px rgb(13 18 32 / 0.18);
+  --shadow-float: 0 2px 12px rgb(13 18 32 / 0.10);
+}
+
+html,
+body {
+  height: 100%;
+  /*
+    Chetga tortilganda sahifa «cho'zilmasin» (Android stretch) va
+    iOS'da rezina bilan ochilib ketmasin — ikkala yo'nalishda ham.
+    MUHIM: hujjatni `html` skroll qiladi, shuning uchun qoida `html` da
+    bo'lishi shart; faqat `body` dagi `overscroll-behavior` viewport'ga
+    ta'sir QILMAYDI (avval shu sabab ishlamagan).
+  */
+  overscroll-behavior: none;
+}
+
+/* #root kontent bilan o'sadi (`height: 100%` EMAS): aks holda u viewport
+   balandligida qoladi va uzun sahifada yopishqoq (sticky) sarlavhalar ota
+   blok tugagan joyda ekrandan chiqib ketadi. Barcha panellar uchun. */
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family:
+    -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto,
+    system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 20px;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  /* Mini App'da gorizontal siljish hech qachon kerak emas */
+  overflow-x: hidden;
+}
+
+/*
+  Raqamlar ustun bo'yicha tekislanadi.
+
+  `tabular-nums`siz «50 000» va «120 000» turli kenglikda chiziladi va
+  ro'yxat qatorlari sakraydi — moliyaviy ilovada bu darhol sezileadi.
+*/
+.tnum,
+[data-money] {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+}
+
+/* Telegram ichida matn tanlash tasodifiy bosishda bezovta qiladi */
+button,
+a,
+[role="button"] {
+  -webkit-tap-highlight-color: transparent;
+}
+button,
+[role="button"] {
+  user-select: none;
+}
+
+/*
+  Pastki navigatsiya ostidagi bo'sh joy.
+
+  Bittagina joyda hisoblanadi, shunda hech bir sahifada oxirgi element
+  navigatsiya tagida qolib ketmaydi. Auditda aynan shu buzilgan edi
+  (Kassa bo'sh holati kesilib qolgan).
+*/
+.pb-nav {
+  padding-bottom: calc(var(--bottom-nav-height) + var(--safe-bottom) + 16px);
+}
+
+/* Sotuvchi menyusi suzuvchi 68px dock: kontent uning soyasi va tashqi
+   8px oralig'i bilan birga to'liq yuqorida tugashi kerak. */
+.pb-seller-nav {
+  padding-bottom: calc(68px + env(safe-area-inset-bottom) + 28px);
+}
+
+/*
+  Toast pastki menyu USTIDA turadi. Standart — oddiy 60px menyu (kassir);
+  suzuvchi 68px dock ko'rsatilgan panellarda (sotuvchi, pattachi) dock
+  komponenti `html.has-dock-nav` qo'yadi va offset dock + 12px bo'ladi.
+*/
+:root {
+  --toast-offset: calc(var(--bottom-nav-height) + var(--safe-bottom) + 16px);
+}
+html.has-dock-nav {
+  --toast-offset: calc(68px + max(8px, var(--safe-bottom)) + 12px);
+}
+
+/* Pattachi menyusi ham suzuvchi 68px dock (sotuvchi bilan bir xil):
+   kapsula + uning ostidagi max(8px, safe-area) + 20px nafas. */
+.pb-dock-nav {
+  padding-bottom: calc(68px + max(8px, var(--safe-bottom)) + 20px);
+}
+
+/* Yopishqoq amal paneli bo'lgan ekranlarda qo'shimcha joy */
+.pb-nav-action {
+  padding-bottom: calc(var(--bottom-nav-height) + var(--safe-bottom) + 84px);
+}
+
+.safe-bottom {
+  padding-bottom: var(--safe-bottom);
+}
+.safe-top {
+  padding-top: env(safe-area-inset-top);
+}
+
+/* Gorizontal siljiydigan chip qatorlari — scrollbar ko'rinmasin */
+.no-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/*
+  Ro'yxat ajratgichi.
+
+  Har qatorga chegara qo'yish o'rniga — oxirgisidan tashqari hammasiga.
+  Shunda blok cheti toza qoladi.
+*/
+.divide-row > * + * {
+  border-top: 1px solid var(--color-line-soft);
+}
+
+/* ---------------------------------------------------------- harakat */
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-surface-2);
+  border-radius: var(--radius-md);
+}
+
+.skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgb(255 255 255 / 0.6),
+    transparent
+  );
+  animation: shimmer 1.4s infinite;
+}
+
+@keyframes sheet-in {
+  from {
+    transform: translateY(100%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Sahifa o'tishi — sezilarli, lekin sekin emas (§67) */
+@keyframes page-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.sheet-panel {
+  animation: sheet-in 220ms cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+.sheet-backdrop {
+  animation: fade-in 180ms ease-out;
+}
+
+.page-in {
+  animation: page-in 160ms ease-out;
+}
+
+/*
+  Harakatni kamaytirish sozlamasi — animatsiyalar to'liq o'chadi.
+  Tezlik va aniqlik animatsiyadan muhimroq.
+*/
+@media (prefers-reduced-motion: reduce) {
+  .skeleton::after,
+  .sheet-panel,
+  .sheet-backdrop,
+  .page-in {
+    animation: none;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Klaviatura fokusi ko'rinadigan bo'lsin (§73) */
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Klaviatura ochiq (chat yozish maydoni fokusda) — pastki menyu klaviatura
+   ustiga "sakrab" chiqmasin: yashiriladi, yozish maydoni ekran tagiga tushadi. */
+html.kb-open .seller-bottom-nav {
+  display: none;
+}

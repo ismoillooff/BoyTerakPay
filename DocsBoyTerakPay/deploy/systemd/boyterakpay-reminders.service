@@ -1,0 +1,24 @@
+[Unit]
+Description=BoyTerakPay — idempotent business reminders
+After=boyterakpay-billing.service
+
+[Service]
+Type=oneshot
+User=root
+WorkingDirectory=/root/MiniAppTelegram/BoyTerakProect/BoyTerakPay/BackendBoyTerakPay
+Environment=DJANGO_SETTINGS_MODULE=config.settings.prod
+ExecStart=/usr/bin/flock --nonblock /run/lock/boyterakpay-reminders.lock \
+    /root/MiniAppTelegram/BoyTerakProect/BoyTerakPay/BackendBoyTerakPay/venv/bin/python \
+    manage.py run_reminders
+TimeoutStartSec=600
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=boyterakpay-reminders
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectKernelTunables=true
+ProtectControlGroups=true
+
+[Install]
+WantedBy=multi-user.target

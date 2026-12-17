@@ -1,0 +1,293 @@
+/* =====================================================================
+   BOYTERAK PAY — MUROJAAT YOZISHMASI (minimal, premium chat)
+   Bitta urg'u rangi (yashil), neytral sirtlar, ko'p havo, kam chegara.
+   ===================================================================== */
+
+.tc {
+  --tc-green: #087a5b;
+  --tc-green-deep: #066349;
+  --tc-text: #101828;
+  --tc-muted: #667085;
+  --tc-faint: #98a2b3;
+  --tc-line: rgb(15 23 42 / .07);
+  --tc-surface: #ffffff;
+  --tc-soft: #f2f4f7;
+  display: flex;
+  flex-direction: column;
+  color: var(--tc-text);
+}
+
+/* — Murojaat haqida ixcham karta ———————————————— */
+
+.tc-summary {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border: 1px solid var(--tc-line);
+  border-radius: 18px;
+  background: var(--tc-surface);
+}
+
+.tc-summary-icon {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  flex: none;
+  place-items: center;
+  border-radius: 12px;
+  background: #e8f5ef;
+  color: var(--tc-green);
+}
+
+.tc-summary-copy {
+  min-width: 0;
+  flex: 1;
+}
+
+.tc-summary-title {
+  margin: 0;
+  overflow: hidden;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 20px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.tc-summary-meta {
+  margin: 2px 0 0;
+  overflow: hidden;
+  color: var(--tc-muted);
+  font-size: 12.5px;
+  line-height: 16px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* — Holat nishoni (sarlavha qatorida) ——————————————— */
+
+.tc-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: var(--tc-soft);
+  color: #475467;
+  font-size: 12px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.tc-status::before {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  content: "";
+}
+
+.tc-status.is-open { background: #fff7e6; color: #b54708; }
+.tc-status.is-review { background: #eef4ff; color: #3538cd; }
+.tc-status.is-answered { background: #e8f5ef; color: var(--tc-green); }
+.tc-status.is-closed { background: var(--tc-soft); color: var(--tc-muted); }
+
+/* — Xabarlar lentasi ——————————————————————————— */
+
+.tc-feed {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 18px 0 8px;
+  list-style: none;
+}
+
+.tc-day {
+  align-self: center;
+  margin: 10px 0 14px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgb(15 23 42 / .05);
+  color: var(--tc-muted);
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+.tc-row {
+  display: flex;
+  flex-direction: column;
+  margin-top: 3px;
+}
+
+.tc-row.is-first { margin-top: 14px; }
+.tc-row.is-mine { align-items: flex-end; }
+.tc-row.is-theirs { align-items: flex-start; }
+
+.tc-author {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0 0 6px 2px;
+  color: var(--tc-muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.tc-avatar {
+  display: grid;
+  width: 22px;
+  height: 22px;
+  place-items: center;
+  border-radius: 50%;
+  background: #e8f5ef;
+  color: var(--tc-green);
+}
+
+.tc-bubble {
+  position: relative;
+  max-width: 82%;
+  padding: 9px 12px 7px;
+  border-radius: 18px;
+  font-size: 15px;
+  line-height: 21px;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.tc-row.is-mine .tc-bubble {
+  background: var(--tc-green);
+  color: #fff;
+}
+
+.tc-row.is-theirs .tc-bubble {
+  border: 1px solid var(--tc-line);
+  background: var(--tc-surface);
+  color: var(--tc-text);
+}
+
+/* Guruhdagi oxirgi xabar — "dum" burchagi. */
+.tc-row.is-mine.is-last .tc-bubble { border-bottom-right-radius: 6px; }
+.tc-row.is-theirs.is-last .tc-bubble { border-bottom-left-radius: 6px; }
+
+.tc-time {
+  float: right;
+  margin: 6px 0 -2px 10px;
+  font-size: 11px;
+  line-height: 14px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.tc-row.is-mine .tc-time { color: rgb(255 255 255 / .72); }
+.tc-row.is-theirs .tc-time { color: var(--tc-faint); }
+
+.tc-empty {
+  padding: 28px 0;
+  color: var(--tc-muted);
+  font-size: 13px;
+  text-align: center;
+}
+
+/* — Yozish maydoni: ekran tagiga MAHKAMLANGAN ——————————————
+   Oddiy holatda pastki menyu ustida; klaviatura ochilganda (html.kb-open)
+   menyu yashiriladi va maydon ko'rinadigan oyna tagiga — klaviatura
+   ustiga tushadi. Telegram webview klaviatura ochilganda o'lchamini
+   kichraytiradi, shuning uchun `bottom` hisobida klaviatura yo'q. */
+
+.tc-dock {
+  position: fixed;
+  z-index: calc(var(--z-nav, 40) + 1);
+  right: 0;
+  bottom: calc(68px + max(8px, var(--safe-bottom, 0px)));
+  left: 0;
+  padding: 14px 0 8px;
+  background: linear-gradient(to top, var(--color-bg, #f5f6f8) 62%, rgb(245 246 248 / 0));
+}
+
+html.kb-open .tc-dock {
+  bottom: var(--kb-offset, 0px);
+  padding-bottom: 8px;
+}
+
+.tc-dock-inner {
+  max-width: 520px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.tc-composer {
+  padding: 5px 5px 5px 16px;
+  border: 1px solid var(--tc-line);
+  border-radius: 24px;
+  background: #fff;
+  box-shadow: 0 6px 24px rgb(15 23 42 / .08);
+}
+
+.tc-composer-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+}
+
+/* 16px — iOS fokusda sahifani kattalashtirmaydi. */
+.tc-input {
+  min-height: 40px;
+  max-height: 132px;
+  flex: 1;
+  padding: 9px 0;
+  border: 0;
+  background: transparent;
+  color: var(--tc-text);
+  font: inherit;
+  font-size: 16px;
+  line-height: 22px;
+  outline: none;
+  resize: none;
+}
+
+.tc-input::placeholder { color: var(--tc-faint); }
+
+.tc-send {
+  display: grid;
+  width: 40px;
+  height: 40px;
+  flex: none;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: var(--tc-green);
+  color: #fff;
+  transition: transform .15s ease, background-color .15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.tc-send:active:not(:disabled) { transform: scale(.92); background: var(--tc-green-deep); }
+.tc-send:disabled { background: #d0d5dd; }
+
+.tc-counter {
+  margin: 2px 50px 2px 0;
+  color: var(--tc-faint);
+  font-size: 11px;
+  text-align: right;
+}
+
+.tc-counter.is-limit { color: #b42318; }
+
+.tc-error { margin: 0 0 6px; }
+
+/* — Yopilgan murojaat ————————————————————————— */
+
+.tc-closed {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+  padding: 12px 16px;
+  border-radius: 16px;
+  background: var(--tc-soft);
+  color: var(--tc-muted);
+  font-size: 13px;
+  text-align: center;
+}

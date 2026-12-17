@@ -1,0 +1,39 @@
+[Unit]
+Description=BoyTerakPay — kunlik ijara hisoblanmalarini yaratish
+After=network-online.target
+Wants=network-online.target
+StartLimitBurst=3
+StartLimitIntervalSec=3600
+
+[Service]
+Type=oneshot
+User=root
+WorkingDirectory=/root/MiniAppTelegram/BoyTerakProect/BoyTerakPay/BackendBoyTerakPay
+Environment=DJANGO_SETTINGS_MODULE=config.settings.prod
+ExecStart=/root/MiniAppTelegram/BoyTerakProect/BoyTerakPay/BackendBoyTerakPay/venv/bin/python \
+    manage.py generate_daily_charges
+
+# Vaqt chegarasi: 1000 shartnoma ~2.6s da bajariladi, 10 daqiqa juda katta
+# zaxira. Osilib qolgan jarayon keyingi kun yugurishini bloklamasligi kerak.
+TimeoutStartSec=600
+
+# Qayta urinish strategiyasi: vaqtinchalik nosozlik (masalan baza band)
+# tufayli kun tashlab ketilmasin. Buyruq idempotent bo'lgani uchun qayta
+# urinish xavfsiz.
+Restart=on-failure
+RestartSec=120
+
+# Loglar journald ga tushadi (JSON formatda, core/logging.py)
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=boyterakpay-billing
+
+# Xavfsizlik chegaralari
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+ProtectKernelTunables=true
+ProtectControlGroups=true
+
+[Install]
+WantedBy=multi-user.target

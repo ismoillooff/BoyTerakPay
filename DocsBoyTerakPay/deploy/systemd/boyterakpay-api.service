@@ -1,0 +1,34 @@
+[Unit]
+Description=BoyTerakPay — Django API (gunicorn)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=notify
+User=root
+WorkingDirectory=/root/MiniAppTelegram/BoyTerakProect/BoyTerakPay/BackendBoyTerakPay
+Environment=DJANGO_SETTINGS_MODULE=config.settings.prod
+Environment=NOTIFICATIONS_TELEGRAM_ENABLED=true
+ExecStart=/root/MiniAppTelegram/BoyTerakProect/BoyTerakPay/BackendBoyTerakPay/venv/bin/gunicorn \
+    config.wsgi:application \
+    --bind 127.0.0.1:8102 \
+    --workers 3 \
+    --timeout 60 \
+    --access-logfile - \
+    --error-logfile -
+
+# DIQQAT — SQLite va ishchilar soni:
+# SQLite bir vaqtda BITTA yozuvchiga ruxsat beradi. WAL + busy_timeout=15s
+# bilan 3 ta ishchi bemalol yetadi (o'qishlar parallel, yozishlar navbatda).
+# Ishchilarni ko'paytirish yozuv o'tkazuvchanligini OSHIRMAYDI.
+
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=boyterakpay-api
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

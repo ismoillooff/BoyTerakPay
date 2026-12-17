@@ -1,0 +1,314 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+
+/*
+  Boyterak Pay — Admin 2.0 dizayn tizimi.
+
+  Moliyaviy operatsion tizim uchun tinch, zich va aniq palitra: raqamlar
+  diqqat markazida, interfeys esa orqa fonda. Rang HECH QACHON yagona signal
+  emas — holat har doim matn/belgi bilan ham ifodalanadi.
+
+  Tokenlar shu yerda markazlashgan: komponentlarda tasodifiy hex YO'Q.
+*/
+@theme {
+  --font-sans: "Inter Variable", ui-sans-serif, -apple-system, "Segoe UI", Roboto, system-ui, sans-serif;
+
+  /* sirtlar */
+  --color-canvas: #f6f7f9;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f8fafc;
+  --color-surface-sunken: #eef1f5;
+
+  /* chiziqlar */
+  --color-line: #e3e7ed;
+  --color-line-soft: #eef1f5;
+  --color-line-strong: #cfd6df;
+
+  /* matn */
+  --color-ink: #0e1726;
+  --color-ink-soft: #4a5567;
+  --color-ink-muted: #8792a3;
+
+  /* aksent */
+  --color-brand: #2450e6;
+  --color-brand-hover: #1c40c4;
+  --color-brand-soft: #edf2ff;
+  --color-brand-ink: #1d3fb8;
+
+  /* semantik — ma'nosi hech qachon o'zgarmaydi */
+  --color-success: #0b8a5f;
+  --color-success-soft: #e7f6ef;
+  --color-warning: #b45309;
+  --color-warning-soft: #fdf3e2;
+  --color-danger: #c92a2a;
+  --color-danger-soft: #fdecec;
+  --color-info: #2563eb;
+  --color-info-soft: #eaf1fe;
+  --color-neutral-soft: #f0f2f5;
+
+  /* eski nomlar (mavjud sahifalar uchun) */
+  --color-paid: #0b8a5f;
+  --color-partial: #b45309;
+  --color-unpaid: #c92a2a;
+
+  /* grafik qatorlari — kanal ranglari barcha grafiklarda bir xil */
+  --color-series-click: #2f6bff;
+  --color-series-payme: #12a594;
+  --color-series-cash: #e5a020;
+  --color-series-other: #9aa5b5;
+  --color-series-charged: #c9d3e0;
+  --color-series-collected: #2450e6;
+  --color-series-debt: #d9485f;
+  --color-series-total: #0e1726;
+
+  /* asosiy (neytral) harakat — to'q, tinch; ko'k aksent faqat havola va fokus uchun */
+  --color-primary: #0e1726;
+  --color-primary-hover: #273246;
+
+  /* yon menyu — och, chegara bilan ajralgan (tugmalar uslubida) */
+  --color-nav: #ffffff;
+  --color-nav-hover: #f3f5f8;
+  --color-nav-active: #eef1f5;
+
+  /* login sahifasidagi to'q panel */
+  --color-sidebar: #0c1220;
+  --color-sidebar-raised: #151d2e;
+  --color-sidebar-line: #1e2839;
+  --color-sidebar-text: #97a3b6;
+  --color-sidebar-strong: #f3f6fb;
+
+  /*
+    Semantik aliaslar (dizayn tizimi nomlari). Yangi kod shularni ishlatadi;
+    yuqoridagi asl nomlar eski sahifalar uchun saqlanadi — qiymat bitta joyda.
+  */
+  --color-border: var(--color-line);
+  --color-text-primary: var(--color-ink);
+  --color-text-secondary: var(--color-ink-soft);
+  --color-text-muted: var(--color-ink-muted);
+
+  /* pul semantikasi — raqam rangi uning MA'NOSINI bildiradi */
+  --color-money-positive: #0b8a5f; /* tushum, undirildi */
+  --color-money-negative: #c92a2a; /* reversal, kamomad */
+  --color-debt: #b42343; /* ochiq qarz — xavfdan farqli, lekin qizil oilada */
+  --color-debt-soft: #fcebef;
+  --color-cash: #a15c07; /* naqd — "qo'lda", nazorat talab qiladi */
+  --color-cash-soft: #fdf3e2;
+  --color-online-payment: #1f5fd6; /* provayder orqali — kuzatiladigan */
+  --color-online-payment-soft: #eaf1fe;
+
+  /* qarz yoshi shkalasi (yangi → eski) */
+  --color-aging-0: #9aa5b5;
+  --color-aging-1: #f0b429;
+  --color-aging-2: #e8833a;
+  --color-aging-3: #d9485f;
+  --color-aging-4: #9b1c31;
+
+  /*
+    Tipografik shkala — semantik nomlar (`text-caption`, `text-body` ...).
+    Tailwind'ning xs/sm/base nomlari ataylab qayta aniqlanmagan: ular
+    mavjud sahifalarda ishlatiladi va o'lchami jimgina o'zgarmasligi kerak.
+  */
+  --text-micro: 10.5px;
+  --text-micro--line-height: 14px;
+  --text-caption: 11.5px;
+  --text-caption--line-height: 16px;
+  --text-label: 12.5px;
+  --text-label--line-height: 18px;
+  --text-body: 13px;
+  --text-body--line-height: 19px;
+  --text-title: 13.5px;
+  --text-title--line-height: 20px;
+  --text-heading: 15px;
+  --text-heading--line-height: 22px;
+  --text-display: 20px;
+  --text-display--line-height: 28px;
+  --text-metric: 21px;
+  --text-metric--line-height: 26px;
+
+  /* balandliklar — tugma, maydon, tanlagich bir xil */
+  --control-h-md: 36px;
+  --control-h-sm: 32px;
+  --control-h-xs: 28px;
+
+  /* radius: kichik, tinch (6–8px) */
+  --radius-card: 8px;
+  --radius-control: 6px;
+  --radius-badge: 4px;
+
+  /* soyalar: deyarli yo'q — chegara ajratadi, soya faqat suzuvchi qatlamda */
+  --shadow-card: 0 1px 2px rgb(14 23 38 / 0.04);
+  --shadow-control: 0 1px 2px rgb(14 23 38 / 0.05);
+  --shadow-pop: 0 12px 32px -12px rgb(14 23 38 / 0.28), 0 2px 6px rgb(14 23 38 / 0.06);
+  --shadow-drawer: -16px 0 40px -20px rgb(14 23 38 / 0.35);
+
+  --focus-ring: 0 0 0 3px rgb(36 80 230 / 0.22);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  color-scheme: light;
+}
+
+body {
+  margin: 0;
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-feature-settings: "cv11", "ss01";
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Pul ustunlari tekislanishi uchun — raqamlar bir xil kenglikda */
+.num {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum", "cv11";
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* --------------------------------------------------------- animatsiyalar */
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes scale-in {
+  from {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes slide-in {
+  from {
+    transform: translateX(24px);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-line-soft);
+  border-radius: 6px;
+}
+
+.skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.75), transparent);
+  animation: shimmer 1.4s infinite;
+}
+
+.animate-fade-up {
+  animation: fade-up 0.2s ease-out both;
+}
+
+.animate-scale-in {
+  animation: scale-in 0.14s ease-out both;
+}
+
+.animate-slide-in {
+  animation: slide-in 0.18s ease-out both;
+}
+
+/* Harakatni kamaytirish so'ralganda barcha animatsiyalar to'xtaydi */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* --------------------------------------------------------- yordamchilar */
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-line-strong) transparent;
+}
+.scrollbar-thin::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background: var(--color-line-strong);
+  border-radius: 4px;
+}
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-dark {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-sidebar-line) transparent;
+}
+
+/* Klaviatura bilan yurish ko'rinadigan bo'lsin */
+:focus-visible {
+  outline: 2px solid var(--color-brand);
+  outline-offset: 2px;
+}
+
+/* Jadval sarlavhasi scroll paytida yopishib turadi */
+.table-sticky thead th {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+}
+
+/* ---------------------------------------------------------------- chop etish
+   Qobiq (yon menyu, sarlavha) `print:hidden` bilan yashiriladi; sahifa o'zi
+   nimani chop etishni `print:` variantlari bilan belgilaydi (Kunlik hisobot). */
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 10mm;
+  }
+  html,
+  body {
+    background: #fff !important;
+  }
+  .print-exact {
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+}

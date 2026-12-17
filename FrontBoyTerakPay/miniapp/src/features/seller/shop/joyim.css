@@ -1,0 +1,795 @@
+/* =====================================================================
+   BOYTERAK PAY — SELLER "SAVDO JOYIM" REDESIGN
+   Exact match to target design reference (media_1789543353849.png):
+   - Circular back button + centered brand header
+   - Pill status chip "Faol savdo joyi"
+   - Compact hero card with unified 3D marketplace scene
+   - Elevated pure white daily rent card with green wallet icon
+   ===================================================================== */
+
+.seller-joyim-theme {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  color: var(--home-text, #101828);
+  padding-bottom: 24px;
+}
+
+/* — Page Intro Header Area —————————————————————————————————————————— */
+
+.joyim-intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 1px;
+}
+
+.joyim-intro-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.joyim-intro-title {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 29px;
+  letter-spacing: -0.025em;
+  color: var(--home-text, #101828);
+  margin: 0;
+}
+
+.joyim-intro-subtitle {
+  font-size: 12.5px;
+  line-height: 17px;
+  color: var(--home-muted, #667085);
+  margin: 0;
+}
+
+.joyim-status-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 12px;
+  border-radius: 9999px;
+  /* full rounded pill */
+  font-size: 12px;
+  font-weight: 650;
+  white-space: nowrap;
+  flex-shrink: 0;
+  box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+}
+
+.joyim-status-chip.active {
+  background-color: #ddf5eb;
+  color: #087a5b;
+  border: 1px solid rgba(8, 122, 91, 0.14);
+}
+
+.joyim-status-chip.warning {
+  background-color: #fff4e5;
+  color: #b45309;
+  border: 1px solid rgba(180, 83, 9, 0.18);
+}
+
+.joyim-status-chip.ended {
+  background-color: #fee2e2;
+  color: #b91c1c;
+  border: 1px solid rgba(185, 28, 28, 0.18);
+}
+
+.joyim-status-chip-icon {
+  width: 15px;
+  height: 15px;
+  object-fit: contain;
+}
+
+.joyim-status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: currentColor;
+}
+
+.joyim-status-dot.pulse {
+  animation: joyim-pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes joyim-pulse {
+
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.45;
+    transform: scale(0.85);
+  }
+}
+
+/* — Marketplace Place Hero (Visual Centerpiece matching media_1789543353849.png) — */
+
+.joyim-hero {
+  position: relative;
+  min-height: 170px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #008770 0%, #00a485 50%, #007a65 100%);
+  padding: 16px 14px 14px 18px;
+  box-shadow: 0 8px 24px rgba(0, 135, 112, 0.22);
+  color: #ffffff;
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  overflow: visible;
+  /* allows tall leafy foliage to gracefully pop out */
+
+}
+
+/* Hero Left Content Layer */
+
+.joyim-hero-body {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 46%;
+  max-width: 190px;
+}
+
+.joyim-hero-top {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.joyim-hero-badge {
+  display: inline-block;
+  font-size: 10px;
+  font-weight: 750;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.joyim-hero-code {
+  margin: 3px 0 1px;
+  font-size: clamp(32px, 8vw, 38px);
+  font-weight: 850;
+  line-height: 1.05;
+  letter-spacing: -0.025em;
+  color: #ffffff;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+.joyim-hero-location {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.9);
+  margin-top: 1px;
+}
+
+/* Hero Daily Rent Surface (Clean white card matching reference) */
+
+.joyim-rent-surface {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 7px 14px 7px 9px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+  width: fit-content;
+  max-width: 195px;
+  margin-top: 10px;
+}
+
+.joyim-rent-wallet {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.joyim-rent-info {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.joyim-rent-label {
+  font-size: 10px;
+  font-weight: 500;
+  color: #64748b;
+  line-height: 1.2;
+}
+
+.joyim-rent-amount {
+  font-size: 16px;
+  font-weight: 800;
+  color: #0b1f1a;
+  line-height: 1.15;
+  white-space: nowrap;
+}
+
+/* Hero Unified 3D Marketplace Scene Layer (Pinned to right half, prominent & bold) */
+
+.joyim-hero-scene {
+  position: absolute;
+  right: -4px;
+  bottom: 0;
+  width: 65%;
+  max-width: 285px;
+  height: 227px;
+  /* extends ~57px above hero card, increased by 15px */
+  pointer-events: none;
+  z-index: 3;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+
+.joyim-scene-composite {
+  width: 105%;
+  height: 105%;
+  object-fit: contain;
+  border-bottom-right-radius: 40px;
+  object-position: bottom right;
+  transform: translateY(5px);
+  filter: drop-shadow(0 6px 16px rgba(0, 50, 40, 0.24));
+}
+
+/* — Location / Sector Detail Card —————————————————————————————————— */
+
+.joyim-location-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--home-surface, #ffffff);
+  border: 1px solid rgba(16, 24, 40, 0.06);
+  border-radius: 10px;
+  padding: 11px 13px;
+  box-shadow: 0 1px 4px rgba(13, 18, 32, 0.03);
+}
+
+.joyim-location-marker {
+  width: 28px;
+  height: 26px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.joyim-location-copy {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  flex: 1;
+}
+
+.joyim-location-heading {
+  font-size: 10.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--home-muted, #667085);
+}
+
+.joyim-location-detail {
+  font-size: 13.5px;
+  font-weight: 650;
+  color: var(--home-text, #101828);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.joyim-location-badge {
+  font-size: 11.5px;
+  font-weight: 650;
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: #f0fdf4;
+  color: #166534;
+  flex-shrink: 0;
+}
+
+/* — 2x2 Contract & Place Overview Grid —————————————————————————————— */
+
+.joyim-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.joyim-section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.joyim-section-title {
+  font-size: 16px;
+  font-weight: 750;
+  letter-spacing: -0.015em;
+  color: var(--home-text, #101828);
+  margin: 0;
+}
+
+.joyim-contract-wrap {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  background: var(--home-surface, #ffffff);
+  border: 1px solid rgba(16, 24, 40, 0.06);
+  box-shadow: 0 2px 8px rgba(13, 18, 32, 0.03);
+  padding: 10px;
+}
+
+.joyim-card-bg-art {
+  position: absolute;
+  right: -6px;
+  bottom: -6px;
+  width: 120px;
+  height: 64px;
+  opacity: 0.12;
+  object-fit: contain;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.joyim-contract-grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.joyim-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  background: #fbfcfc;
+  border: 1px solid rgba(16, 24, 40, 0.04);
+  border-radius: 8px;
+  padding: 10px 10px 9px;
+  min-width: 0;
+}
+
+.joyim-cell-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+}
+
+.joyim-cell-icon {
+  width: 32px;
+  height: 26px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.joyim-cell-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.joyim-status-icon-mini {
+  width: 18px;
+  height: 14px;
+  object-fit: contain;
+}
+
+.joyim-cell-label {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--home-muted, #667085);
+  margin-top: 3px;
+}
+
+.joyim-cell-value {
+  font-size: 14px;
+  font-weight: 750;
+  color: var(--home-text, #101828);
+  line-height: 18px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.joyim-cell-desc {
+  font-size: 10.5px;
+  line-height: 14px;
+  color: var(--home-muted, #667085);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* — Pattachi Collector Contact Card ———————————————————————————————— */
+
+.joyim-collector-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: var(--home-surface, #ffffff);
+  border: 1px solid rgba(16, 24, 40, 0.06);
+  border-radius: 10px;
+  padding: 12px 14px;
+  box-shadow: 0 2px 8px rgba(13, 18, 32, 0.03);
+}
+
+.joyim-collector-avatar {
+  width: 44px;
+  height: 40px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.joyim-collector-info {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  flex: 1;
+  min-width: 0;
+}
+
+.joyim-collector-name {
+  font-size: 15px;
+  font-weight: 750;
+  color: var(--home-text, #101828);
+  margin: 0;
+  line-height: 19px;
+}
+
+.joyim-collector-phone {
+  font-size: 13px;
+  font-weight: 650;
+  color: var(--home-green, #087a5b);
+  text-decoration: none;
+  line-height: 16px;
+}
+
+.joyim-collector-hint {
+  font-size: 11px;
+  line-height: 14px;
+  color: var(--home-muted, #667085);
+  margin: 0;
+}
+
+.joyim-call-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #087a5b 0%, #10a878 100%);
+  box-shadow: 0 4px 12px rgba(8, 122, 91, 0.22);
+  color: #ffffff;
+  text-decoration: none;
+  flex-shrink: 0;
+  transition: transform 0.12s ease, box-shadow 0.12s ease;
+}
+
+.joyim-call-btn:active {
+  transform: scale(0.94);
+  box-shadow: 0 2px 4px rgba(8, 122, 91, 0.15);
+}
+
+.joyim-call-icon {
+  width: 22px;
+  height: 21px;
+  object-fit: contain;
+}
+
+/* — Tariff Information & Explanation ——————————————————————————————— */
+
+.joyim-tariff-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: var(--home-surface, #ffffff);
+  border: 1px solid rgba(16, 24, 40, 0.06);
+  border-radius: 10px;
+  padding: 14px;
+  box-shadow: 0 2px 8px rgba(13, 18, 32, 0.03);
+}
+
+.joyim-tariff-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.joyim-tariff-main {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.joyim-tariff-coins {
+  width: 38px;
+  height: 24px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.joyim-tariff-copy {
+  display: flex;
+  flex-direction: column;
+}
+
+.joyim-tariff-label {
+  font-size: 10.5px;
+  font-weight: 650;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--home-muted, #667085);
+}
+
+.joyim-tariff-value {
+  font-size: 19px;
+  font-weight: 800;
+  color: var(--home-green, #087a5b);
+  line-height: 23px;
+}
+
+.joyim-tariff-doc-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background: #f8fafc;
+  border: 1px solid rgba(16, 24, 40, 0.06);
+  padding: 3px 8px;
+  border-radius: 6px;
+  font-size: 10.5px;
+  font-weight: 650;
+  color: var(--home-muted, #667085);
+  flex-shrink: 0;
+}
+
+.joyim-list-doc-icon {
+  width: 15px;
+  height: 13px;
+  object-fit: contain;
+}
+
+.joyim-tariff-explanation {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  background: #f8fafc;
+  border: 1px solid rgba(16, 24, 40, 0.05);
+  border-radius: 8px;
+  padding: 9px 11px;
+}
+
+.joyim-info-icon {
+  width: 22px;
+  height: 15px;
+  object-fit: contain;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.joyim-explanation-text {
+  font-size: 11.5px;
+  line-height: 15px;
+  color: var(--home-muted, #667085);
+  margin: 0;
+}
+
+/* — Tariff History Section ————————————————————————————————————————— */
+
+.joyim-history-card {
+  background: var(--home-surface, #ffffff);
+  border: 1px solid rgba(16, 24, 40, 0.06);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(13, 18, 32, 0.03);
+}
+
+.joyim-history-heading-icon {
+  width: 20px;
+  height: 12px;
+  object-fit: contain;
+}
+
+.joyim-history-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.joyim-history-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 11px 14px;
+  border-bottom: 1px solid rgba(16, 24, 40, 0.05);
+}
+
+.joyim-history-item:last-child {
+  border-bottom: none;
+}
+
+.joyim-history-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  flex: 1;
+}
+
+.joyim-rate-status-img {
+  width: 26px;
+  height: 15px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.joyim-rate-meta {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.joyim-rate-dates {
+  font-size: 13px;
+  font-weight: 650;
+  color: var(--home-text, #101828);
+  line-height: 16px;
+}
+
+.joyim-rate-reason {
+  font-size: 11px;
+  color: var(--home-muted, #667085);
+  line-height: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.joyim-history-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2px;
+  flex-shrink: 0;
+}
+
+.joyim-rate-amount {
+  font-size: 14px;
+  font-weight: 770;
+  color: var(--home-text, #101828);
+}
+
+.joyim-rate-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 6px;
+  border-radius: 6px;
+  font-size: 9.5px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+.joyim-rate-chip.current {
+  background: var(--home-mint, #e8f5ef);
+  color: var(--home-green, #087a5b);
+}
+
+.joyim-rate-chip.previous {
+  background: #f1f5f9;
+  color: #64748b;
+}
+
+.joyim-rate-chip.pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.joyim-rate-chip.warning {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+.joyim-empty-history {
+  padding: 20px 14px;
+  text-align: center;
+  color: var(--home-muted, #667085);
+  font-size: 12.5px;
+}
+
+/* — Responsive Adjustments —————————————————————————————————————————— */
+
+@media (max-width: 390px) {
+  .joyim-hero {
+    min-height: 210px;
+    max-height: 224px;
+    padding: 14px 14px 12px;
+  }
+
+  .joyim-hero-body {
+    min-height: 174px;
+  }
+
+  .joyim-art-stall {
+    width: 155px;
+    height: 102px;
+  }
+
+  .joyim-art-gate {
+    width: 175px;
+    height: 105px;
+  }
+}
+
+@media (max-width: 350px) {
+  .joyim-intro-title {
+    font-size: 21px;
+    line-height: 25px;
+  }
+
+  .joyim-hero {
+    min-height: 195px;
+    max-height: 210px;
+    padding: 12px 12px 10px;
+  }
+
+  .joyim-hero-body {
+    min-height: 165px;
+  }
+
+  .joyim-hero-code {
+    font-size: 28px;
+  }
+
+  .joyim-art-stall {
+    width: 135px;
+    height: 90px;
+    right: 4px;
+  }
+
+  .joyim-contract-grid {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .joyim-collector-card {
+    padding: 10px;
+    gap: 8px;
+  }
+
+  .joyim-call-btn {
+    width: 44px;
+    height: 44px;
+  }
+}
+/* Pattachiga qo'ng'iroq havolasi — 16px balandlik edi. Bosiladigan maydon
+   36px, ko'rinish (qator balandligi) o'zgarmaydi. */
+.joyim-collector-phone {
+  display: inline-flex;
+  min-height: 36px;
+  align-items: center;
+  margin-block: -10px;
+}

@@ -1,0 +1,20 @@
+[Unit]
+Description=BoyTerakPay — kunlik hisoblashni ishga tushirish
+Requires=boyterakpay-billing.service
+
+[Timer]
+# Har kuni 00:15 (Asia/Tashkent). Yarim tundan 15 daqiqa keyin —
+# soat siljishi yoki sekin yozuv sababli oldingi kunga tushib qolmasligi uchun.
+OnCalendar=*-*-* 00:15:00 Asia/Tashkent
+Persistent=true
+
+# Nima uchun Persistent=true:
+# server o'chgan yoki qayta yuklangan bo'lsa, o'tkazib yuborilgan yugurish
+# yoqilgandan keyin DARHOL bajariladi. Aks holda o'sha kun hisoblanmasiz
+# qolardi va buni faqat reconcile aniqlardi.
+
+# Bir necha xizmat bir vaqtda yonmasligi uchun tasodifiy kechikish.
+RandomizedDelaySec=60
+
+[Install]
+WantedBy=timers.target
